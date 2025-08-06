@@ -1,0 +1,16 @@
+{
+  "name": "shrinkwatch-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for ShrinkWatch - Product Shrinkflation Tracker",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=/index.html",
+    "build": "echo 'Frontend is static HTML/CSS/JS'",
+    "dev": "live-server --port=3000 --open=/index.html"
+  },
+  "keywords": ["shrinkflation", "product-tracking", "consumer-awareness"],
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+} 
